@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use Narrative Engine or reference its architecture in academic or engineering work, please cite the software and its Zenodo Technical Report below."
+title: "Narrative Engine: Narrative-to-Code Orchestrator & Visual Story IDE with Native Model Context Protocol (MCP)"
+version: "1.0.0-beta"
+date-released: "2026-12-11"
+license: "Apache-2.0"
+repository-code: "https://github.com/MarkusMarrei/narrative-engine"
+url: "https://github.com/MarkusMarrei/narrative-engine"
+authors:
+  - family-names: "Marrei"
+    given-names: "Markus"
+    email: "markus.marrei@gmail.com"
+    orcid: "https://orcid.org/0009-0008-8098-2652"
+keywords:
+  - "Model Context Protocol"
+  - "MCP Server"
+  - "Interactive Storytelling"
+  - "Visual Novel IDE"
+  - "Autonomous AI Agents"
+  - "Directed Narrative Graph"
+  - "Static Graph Auditing"
+  - "React Flow"
+  - "Fastify"
+preferred-citation:
+  type: report
+  title: "Narrative Engine: Event-Driven Interactive Story Architecture and Dual-Transport Model Context Protocol Orchestration for Autonomous Game Compilation"
+  authors:
+    - family-names: "Marrei"
+      given-names: "Markus"
+      orcid: "https://orcid.org/0009-0008-8098-2652"
+  year: 2026
+  month: 12
+  institution:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25076631"
+  url: "https://doi.org/10.5281/zenodo.25076631"

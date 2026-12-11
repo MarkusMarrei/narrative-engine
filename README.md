@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square" alt="License" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25076631"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25076631.svg" alt="Zenodo DOI" /></a>
   <img src="https://img.shields.io/badge/Release-v1.0.0--beta-amber.svg?style=flat-square" alt="Beta Release" />
   <img src="https://img.shields.io/badge/Verified%20On-AMD%20Ryzen%207%207840HS%20%7C%20Radeon%20780M-blueviolet.svg?style=flat-square" alt="Verified Hardware" />
   <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-20%2B-green.svg?style=flat-square" alt="Node.js Version" /></a>
@@ -266,8 +267,42 @@ narrative-engine/
 ├── mcp_config_example.json        # MCP agent configuration template
 ├── CONTRIBUTING.md                # Development & contribution guidelines
 ├── SECURITY.md                    # Security vulnerability reporting policy
+├── CITATION.cff                   # Machine-readable Zenodo & ORCID citation
 ├── LICENSE                        # Apache 2.0 License
 └── README.md
+```
+
+---
+
+## 📚 Technical Report & Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076631.svg)](https://doi.org/10.5281/zenodo.25076631)
+
+- **Title:** *Narrative Engine: Event-Driven Interactive Story Architecture and Dual-Transport Model Context Protocol Orchestration for Autonomous Game Compilation*
+- **Author:** Markus Marrei ([ORCID: 0009-0008-8098-2652](https://orcid.org/0009-0008-8098-2652))
+- **Publication Date & Format:** December 2026 · Bilingual Technical Report (21-page PDF, **English + Russian**)
+- **Version DOI (v1.0.0):** [`https://doi.org/10.5281/zenodo.25076631`](https://doi.org/10.5281/zenodo.25076631) ([Zenodo Record](https://zenodo.org/records/25076631))
+- **Concept DOI (All Versions):** [`https://doi.org/10.5281/zenodo.25076630`](https://doi.org/10.5281/zenodo.25076630)
+
+**Topics covered in the report:**
+- Dual-level typed narrative contract (`@narrative-engine/shared`): 10 visual flow node types and 9 `StoryAction` sequence primitives.
+- Dual-transport **Model Context Protocol (MCP v1.6.1)** (`stdio` with clean `stderr` logging + live `SSE` & WebSocket canvas mirroring).
+- Deterministic static graph audit engine (`AuditService`) with BFS reachability analysis, type guards, loop checks, and quantitative Maturity Score (0–100%).
+- Non-destructive local media proxy (`HTTP 206` byte-range streaming), cross-platform GPU/Vulkan 1.3 telemetry, and `os.tmpdir()` ZIP compilation.
+- Observed engineering failure modes, platform verification scope, and full applicability boundaries.
+
+**BibTeX Citation:**
+```bibtex
+@techreport{marrei2026narrative,
+  author       = {Marrei, Markus},
+  title        = {{Narrative Engine: Event-Driven Interactive Story Architecture and Dual-Transport Model Context Protocol Orchestration for Autonomous Game Compilation}},
+  year         = {2026},
+  month        = dec,
+  institution  = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25076631},
+  url          = {https://doi.org/10.5281/zenodo.25076631}
+}
 ```
 
 ---
@@ -275,6 +310,7 @@ narrative-engine/
 ## 👤 Author
 
 **Markus Marrei (Маркус Маррей)**
+- ORCID: [0009-0008-8098-2652](https://orcid.org/0009-0008-8098-2652)
 - Email: [markus.marrei@gmail.com](mailto:markus.marrei@gmail.com)
 - GitHub: [@MarkusMarrei](https://github.com/MarkusMarrei)
 

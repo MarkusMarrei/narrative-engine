@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/Лицензия-Apache%202.0-blue.svg?style=flat-square" alt="Лицензия" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25076631"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25076631.svg" alt="Zenodo DOI" /></a>
   <img src="https://img.shields.io/badge/Релиз-v1.0.0--beta-amber.svg?style=flat-square" alt="Бета-релиз" />
   <img src="https://img.shields.io/badge/Протестировано-AMD%20Ryzen%207%207840HS%20%7C%20Radeon%20780M-blueviolet.svg?style=flat-square" alt="Железо" />
   <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-20%2B-green.svg?style=flat-square" alt="Версия Node.js" /></a>
@@ -222,9 +223,43 @@ npm run dev
 
 ---
 
+## 📚 Технический отчёт и цитирование
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076631.svg)](https://doi.org/10.5281/zenodo.25076631)
+
+- **Название:** *Narrative Engine: событийно-ориентированная архитектура интерактивных историй и двухтранспортная оркестрация через Model Context Protocol для автономной сборки игр*
+- **Автор:** Маркус Маррей / Markus Marrei ([ORCID: 0009-0008-8098-2652](https://orcid.org/0009-0008-8098-2652))
+- **Дата и формат:** Декабрь 2026 г. · Двуязычный технический отчёт (PDF на 21 страницу: **English + Русский**)
+- **Version DOI (v1.0.0):** [`https://doi.org/10.5281/zenodo.25076631`](https://doi.org/10.5281/zenodo.25076631) ([Страница на Zenodo](https://zenodo.org/records/25076631))
+- **Concept DOI (для всех версий):** [`https://doi.org/10.5281/zenodo.25076630`](https://doi.org/10.5281/zenodo.25076630)
+
+**Ключевые разделы отчёта:**
+- Двухуровневый типизированный контракт данных (`@narrative-engine/shared`): 10 типов атомарных нод и 9 примитивов последовательности `StoryAction`.
+- Двухтранспортный сервер **Model Context Protocol (MCP v1.6.1)**: `stdio` со строгим разделением логов на `stderr` и живой `SSE` с синхронизацией холста через WebSocket.
+- Детерминированный статический аудит графа (`AuditService`): обход BFS, проверка тупиков, типов переменных, самоциклов и расчёт индекса зрелости сюжета (Maturity Score, 0–100%).
+- Неразрушающий локальный медиа-стриминг (`HTTP 206`), кроссплатформенная диагностика GPU/Vulkan 1.3 и сборка в изолированном каталоге `os.tmpdir()`.
+- Инженерный постмортем, статус верификации платформ и границы применимости.
+
+**Цитирование (BibTeX):**
+```bibtex
+@techreport{marrei2026narrative,
+  author       = {Marrei, Markus},
+  title        = {{Narrative Engine: Event-Driven Interactive Story Architecture and Dual-Transport Model Context Protocol Orchestration for Autonomous Game Compilation}},
+  year         = {2026},
+  month        = dec,
+  institution  = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25076631},
+  url          = {https://doi.org/10.5281/zenodo.25076631}
+}
+```
+
+---
+
 ## 👤 Автор
 
 **Markus Marrei (Маркус Маррей)**
+- ORCID: [0009-0008-8098-2652](https://orcid.org/0009-0008-8098-2652)
 - Email: [markus.marrei@gmail.com](mailto:markus.marrei@gmail.com)
 - GitHub: [@MarkusMarrei](https://github.com/MarkusMarrei)
 
